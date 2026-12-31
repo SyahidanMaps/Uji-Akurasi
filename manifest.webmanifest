@@ -1,7 +1,7 @@
 {
  "id": "./",
- "name": "Uji Akurasi Klasifikasi",
- "short_name": "Uji Akurasi",
+ "name": "LULC Accuracy",
+ "short_name": "LULC Accuracy",
  "description": "Uji akurasi peta klasifikasi berbasis piksel dan objek: interpretasi citra, matriks konfusi, OA, UA, PA, F1, dan kappa.",
  "lang": "id",
  "start_url": "./",
